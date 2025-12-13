@@ -98,6 +98,11 @@ Launch targeted marketing campaigns based on insights
 Add predictive modeling for churn and default risk
 
 📷 Dashboard Preview
+<img src="Dashobards/Landing-page.jpg" width="700">
+<img src="Dashobards/Demographics.jpg" width="700">
+<img src="Dashobards/Behaviour.jpg" width="700">
+<img src="Dashobards/Segmentation.jpg" width="700">
+<img src="images/demographics.png" width="700">
 ![Bank-Customer-Segmentation-Analysis](Dashobards/Landing-page.jpg)
 ![Bank-Customer-Segmentation-Analysis](Dashobards/Demographics.jpg)
 ![Bank-Customer-Segmentation-Analysis](Dashobards/Dehaviour.jpg)
