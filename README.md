@@ -1,101 +1,11 @@
-🏦 Bank Customer Analytics Dashboard (Power BI)
-📌 Project Overview
-
-This project focuses on building an end-to-end Bank Customer Analytics system using Power BI to analyze customer demographics, behavior, profitability, and risk.
-The goal is to help banks make data-driven decisions related to customer retention, risk management, and targeted marketing.
-
-🎯 Objectives
-
-Understand customer demographics and behavior
-
-Segment customers using RFM (Recency, Frequency, Monetary) analysis
-
-Identify high-value, at-risk, and lost customers
-
-Analyze profitability vs risk using simulated credit scores
-
-Provide interactive dashboards for business insights
-
-🧩 Dataset Overview
-
-The dataset includes:
-
-Customer details (DOB, gender, location)
-
-Transaction details (amount, date, time)
-
-Account balance and monetary values
-
-🧹 Data Cleaning & Preparation
-
-Removed invalid and extreme CustomerDOB values as they had negligible impact on analysis
-
-Converted TransactionDate and TransactionTime from text to proper date/time data types
-
-Split data into a Fact table (Transactions) and a Dimension table (Customers) to reduce redundancy and improve query performance
-
-📊 Dashboard Pages & Key Insights
-1️⃣ Customer Demographic Analysis
-
-Majority of customers are male (≈72%)
-
-30–45 age group dominates the customer base
-
-Metro cities like Bangalore, Mumbai, and New Delhi have the highest customer concentration
-
-2️⃣ Customer Behaviour Insights
-
-Weekdays and evening hours show peak transaction activity
-
-Customers aged 30–45 contribute the highest transaction value
-
-Clear trends in transaction volume over time
-
-3️⃣ Customer Segmentation Analysis (RFM)
-
-Customers segmented into Champions, Loyal, New, At Risk, and Lost
-
-At-Risk customers generate the highest revenue
-
-Champions show the highest frequency and average monetary value
-
-4️⃣ Profitability & Risk Indicators
-
-Added simulated Credit Score and Risk Levels
-
-Majority of customers fall under High Risk
-
-Medium Risk customers maintain higher account balances than High Risk customers
-
-Identified high-revenue but high-risk customers for proactive monitoring
-
-🛠 Tools & Technologies
-
-Power BI – Data modeling, DAX, dashboards
-
-Power Query – Data cleaning and transformation
-
-DAX – RFM scoring, KPIs, measures
-
-🚀 Key Outcomes
-
-Identified high-value customers for retention strategies
-
-Enabled early risk detection using credit score simulation
-
-Delivered an interactive, business-ready analytics dashboard
-
-Provided insights to support customer loyalty and smarter risk management
-
-🔮 Future Enhancements
-
-Validate RFM thresholds with domain experts
-
-Integrate segmentation and risk data into CRM systems
-
-Launch targeted marketing campaigns based on insights
-
-Add predictive modeling for churn and default risk
+That's an excellent set of dashboards for a Bank Customer Churn Analysis project! I can certainly help you draft a comprehensive README file content for your GitHub repository.A good README should clearly explain the project's purpose, the data used, the methodology, the key findings, and how to replicate the analysis.Here is a structured README content you can use:🏦 Bank Customer Churn Analysis using Power BI🎯 Project OverviewThis project focuses on analyzing bank customer data to understand the factors driving customer churn and to segment the customer base for targeted retention strategies. The analysis is performed using Microsoft Power BI to create interactive and insightful dashboards across four key areas: Profitability & Risk, Customer Segmentation, Customer Demographics, and Customer Behavior.The primary goal is to provide data-driven insights to the bank's management team to improve customer retention rates, maximize profitability, and effectively manage risk.📊 Dashboards & Key InsightsThe analysis is presented across four interlinked Power BI dashboards:1. Profitability & Risk IndicatorsObjective: To assess the financial health of the customer base and quantify risk levels.Key Metrics: Total Monetary Value ($\text{₹ }1.47\text{bn}$), Average Credit Score (154.92), and customer count by risk level (High, Medium, Low).Key Findings:High-Risk Customers: Represent $634\text{K}$ of the customer base (75.96% of the analyzed segment).Monetary Value vs. Risk: Customers classified as Medium Risk have the highest average account balance ($\text{₹ }144.31\text{K}$), suggesting they hold significant potential value if retained.RFM and Credit Score: The 'Champions' RFM segment shows the highest average credit score, highlighting their value and stability.2. Customer Segmentation AnalysisObjective: To segment customers using the RFM (Recency, Frequency, Monetary) model to identify the most valuable and at-risk groups.Key Segments: Champions, Loyal, New, At Risk, and Lost.Key Findings:RFM Distribution: The 'New' segment accounts for the largest proportion of customers ($272.74\text{K}$ or $44.04\%$), followed by the 'Lost' segment ($130.9\text{K}$ or $21.14\%$).Monetary Value: The Champions segment has the highest average monetary value per customer ($\text{over } \text{₹ }4\text{K}$), making them the most valuable group.Total Revenue: The At Risk segment contributes the highest total revenue to date ($\text{over } \text{₹ }0.4\text{bn}$), indicating a high potential loss if they churn.Most Common Age Group: $30\text{--}45$ is the most common age group across all RFM segments.3. Customer Demographic AnalysisObjective: To explore the demographic profile of the customer base.Key Metrics: Total Customers ($880\text{K}$), Gender Split (Male $604\text{K}$ / Female $231\text{K}$), and Average Age (39.77).Key Findings:Gender Skew: The customer base is predominantly Male ($72.32\%$).Location: Mumbai, Bangalore, and New Delhi are the top three locations with the highest number of customers.Age Distribution: The majority of customers fall within the $30\text{--}45$ age group.4. Customer Behaviour InsightsObjective: To analyze transaction patterns, average balances, and temporal trends in customer activity.Key Metrics: Total Transactions ($1.04\text{M}$), Avg Account Balance ($\text{₹ }102.13\text{K}$), and Avg Transaction Amount ($\text{₹ }1,566.28$).Key Findings:Transaction Value by Age: The $30\text{--}45$ age group contributes the highest total transaction amount.Temporal Trend: Transaction volume shows a noticeable decline starting from September 2016, which could be a potential early indicator of impending churn or market changes.Weekly/Hourly Activity: Transaction frequency peaks during the mid-week (Tuesday, Wednesday) and during the afternoon/evening hours (17:00 - 23:00).🛠️ Technology StackData Analysis & Visualization: Microsoft Power BI DesktopData Source: (Specify your data source, e.g., SQL Database, CSV file, Excel)Data Modeling: Star Schema (if applicable) or a simple dimensional model.Methodology: RFM (Recency, Frequency, Monetary) Analysis for customer segmentation.🚀 Recommended Actions for the BankBased on the dashboard insights, the following retention strategies are recommended:High-Value Retention: Immediately focus on the Medium Risk and At Risk segments, as they hold the highest account balances and contribute the most total revenue, respectively. They represent the highest potential loss.Targeted Campaigns: Develop specific retention campaigns for the $30\text{--}45$ male demographic in Mumbai/Bangalore, as they are the largest segment of the customer base.Investigate Transaction Drop: Analyze the reason for the significant drop in Total Transaction Amount starting in September 2016. This is a critical indicator that needs immediate attention.Promotional Timing: Schedule customer engagement campaigns and push notifications during peak transaction hours (17:00 - 23:00) and mid-week to maximize visibility and effectiveness.💾 Repository Structure├── data/
+│   ├── bank_customer_data.csv        # Raw or Cleaned dataset used for analysis
+├── dashboards/
+│   ├── Bank_Churn_Analysis.pbix      # Power BI project file
+├── README.md                         # Project description and insights
+├── LICENCE                           # (Optional)
+📝 How to View/Use the ProjectClone the Repository:Bashgit clone https://github.com/YourUsername/Your-Repo-Name.git
+Install Power BI: Download and install Microsoft Power BI Desktop.Open Project File: Open the Bank_Churn_Analysis.pbix file located in the dashboards/ folder.Interact: Explore the four dashboards and utilize the slicers (e.g., Age Group, Risk Level, RFM Segment) to drill down into specific customer groups.
 
 📷 Dashboard Preview
 <img width="1094" height="702" alt="Screenshot 2025-12-13 114118" src="https://github.com/user-attachments/assets/6b459712-208b-457c-854e-750f4ad92667" />
