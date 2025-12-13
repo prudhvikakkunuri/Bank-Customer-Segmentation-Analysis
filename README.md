@@ -98,9 +98,9 @@ Launch targeted marketing campaigns based on insights
 Add predictive modeling for churn and default risk
 
 📷 Dashboard Preview
-![Customer Demographics](Dashobards/Landing-page.jpg)
-![Customer Demographics](Dashobards/Demographics.jpg)
-![Customer Behaviour](Dashobards/Dehaviour.jpg)
-![Customer Segmentation](Dashobards/Segmentation.jpg)
-![Risk & Profitability](Dashobards/Risk.jpg)
+![Bank-Customer-Segmentation-Analysis](Dashobards/Landing-page.jpg)
+![Bank-Customer-Segmentation-Analysis](Dashobards/Demographics.jpg)
+![Bank-Customer-Segmentation-Analysis](Dashobards/Dehaviour.jpg)
+![Bank-Customer-Segmentation-Analysis](Dashobards/Segmentation.jpg)
+![Bank-Customer-Segmentation-Analysis](Dashobards/Risk.jpg)
 Screenshots of all dashboards are included in the repository.
