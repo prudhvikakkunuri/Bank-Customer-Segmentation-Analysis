@@ -41,10 +41,6 @@ The dashboards are fully **interactive**, allowing stakeholders to drill down by
 - Customer Distribution by Risk Level (Donut Chart)  
 - Average Credit Score by RFM Segment  
 - Customer-level table with monetary value and risk classification  
-
-📷 Dashboard Preview  
-![Profitability and Risk Indicators](images/profitability_risk.png)
-
 ---
 
 ## 2️⃣ Customer Segmentation Analysis (RFM)
@@ -69,8 +65,6 @@ The dashboards are fully **interactive**, allowing stakeholders to drill down by
 - Frequency Score Analysis by RFM Segment  
 - Most common age group across segments (30–45)
 
-📷 Dashboard Preview  
-![Customer Segmentation Analysis](images/customer_segmentation.png)
 
 ---
 
@@ -94,7 +88,11 @@ The dashboards are fully **interactive**, allowing stakeholders to drill down by
 - Transactions by Weekday and Transaction Hour  
 
 📷 Dashboard Preview  
-![Customer Behaviour Insights](images/customer_behaviour.png)
+<img width="1094" height="702" alt="Screenshot 2025-12-13 114118" src="https://github.com/user-attachments/assets/6b459712-208b-457c-854e-750f4ad92667" />
+<img width="1097" height="707" alt="Screenshot 2025-12-13 032456" src="https://github.com/user-attachments/assets/c86c95cd-2f12-4c92-9ec9-8045720e6be6" />
+<img width="1097" height="708" alt="Screenshot 2025-12-13 032408" src="https://github.com/user-attachments/assets/cfb5861f-dfa4-4cd6-b1dc-ce75ec6bcb8f" />
+<img width="1099" height="708" alt="Screenshot 2025-12-13 025140" src="https://github.com/user-attachments/assets/39cf385c-2e42-4bcc-a5fb-fcb06db60761" />
+<img width="1102" height="707" alt="Screenshot 2025-12-13 024525" src="https://github.com/user-attachments/assets/ec81a5bf-628d-431d-9375-b936efc7dd48" />
 
 ---
 
@@ -119,8 +117,6 @@ The dashboards are fully **interactive**, allowing stakeholders to drill down by
 - Customers by Age Group and Gender  
 - Detailed customer-level demographic table  
 
-📷 Dashboard Preview  
-![Customer Demographic Analysis](images/customer_demographics.png)
 
 ---
 
@@ -181,11 +177,6 @@ The dashboards are fully **interactive**, allowing stakeholders to drill down by
 ```
 
 📷 Dashboard Preview
-<img width="1094" height="702" alt="Screenshot 2025-12-13 114118" src="https://github.com/user-attachments/assets/6b459712-208b-457c-854e-750f4ad92667" />
-<img width="1097" height="707" alt="Screenshot 2025-12-13 032456" src="https://github.com/user-attachments/assets/c86c95cd-2f12-4c92-9ec9-8045720e6be6" />
-<img width="1097" height="708" alt="Screenshot 2025-12-13 032408" src="https://github.com/user-attachments/assets/cfb5861f-dfa4-4cd6-b1dc-ce75ec6bcb8f" />
-<img width="1099" height="708" alt="Screenshot 2025-12-13 025140" src="https://github.com/user-attachments/assets/39cf385c-2e42-4bcc-a5fb-fcb06db60761" />
-<img width="1102" height="707" alt="Screenshot 2025-12-13 024525" src="https://github.com/user-attachments/assets/ec81a5bf-628d-431d-9375-b936efc7dd48" />
 
 
 Screenshots of all dashboards are included in the repository.
