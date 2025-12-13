@@ -98,14 +98,11 @@ Launch targeted marketing campaigns based on insights
 Add predictive modeling for churn and default risk
 
 📷 Dashboard Preview
-<img src="Dashobards/Landing-page.jpg" width="700">
-<img src="Dashobards/Demographics.jpg" width="700">
-<img src="Dashobards/Behaviour.jpg" width="700">
-<img src="Dashobards/Segmentation.jpg" width="700">
-<img src="images/demographics.png" width="700">
-![Bank-Customer-Segmentation-Analysis](Dashobards/Landing-page.jpg)
-![Bank-Customer-Segmentation-Analysis](Dashobards/Demographics.jpg)
-![Bank-Customer-Segmentation-Analysis](Dashobards/Dehaviour.jpg)
-![Bank-Customer-Segmentation-Analysis](Dashobards/Segmentation.jpg)
-![Bank-Customer-Segmentation-Analysis](Dashobards/Risk.jpg)
+<img width="1094" height="702" alt="Screenshot 2025-12-13 114118" src="https://github.com/user-attachments/assets/6b459712-208b-457c-854e-750f4ad92667" />
+<img width="1097" height="707" alt="Screenshot 2025-12-13 032456" src="https://github.com/user-attachments/assets/c86c95cd-2f12-4c92-9ec9-8045720e6be6" />
+<img width="1097" height="708" alt="Screenshot 2025-12-13 032408" src="https://github.com/user-attachments/assets/cfb5861f-dfa4-4cd6-b1dc-ce75ec6bcb8f" />
+<img width="1099" height="708" alt="Screenshot 2025-12-13 025140" src="https://github.com/user-attachments/assets/39cf385c-2e42-4bcc-a5fb-fcb06db60761" />
+<img width="1102" height="707" alt="Screenshot 2025-12-13 024525" src="https://github.com/user-attachments/assets/ec81a5bf-628d-431d-9375-b936efc7dd48" />
+
+
 Screenshots of all dashboards are included in the repository.
