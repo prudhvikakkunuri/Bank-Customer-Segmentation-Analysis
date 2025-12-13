@@ -98,8 +98,9 @@ Launch targeted marketing campaigns based on insights
 Add predictive modeling for churn and default risk
 
 📷 Dashboard Preview
-![Customer Demographics](Dashobards/demographics.png)
-![Customer Segmentation](Dashobards/segmentation.png)
-![Risk & Profitability](Dashobards/risk.png)
-![Customer Behaviour](Dashobards/behaviour.png)
+![Customer Demographics](Dashobards/Landing-page.jpg)
+![Customer Demographics](Dashobards/Demographics.jpg)
+![Customer Behaviour](Dashobards/Dehaviour.jpg)
+![Customer Segmentation](Dashobards/Segmentation.jpg)
+![Risk & Profitability](Dashobards/Risk.jpg)
 Screenshots of all dashboards are included in the repository.
