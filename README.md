@@ -1,102 +1,105 @@
-# 🧮 Bank Customer Segment & Risk Analysis – Power BI
+🏦 Bank Customer Analytics Dashboard (Power BI)
+📌 Project Overview
 
-This project is an end-to-end **Power BI dashboard** for analyzing **bank customer behavior, segmentation, and risk**.  
-It transforms raw customer and transaction data into actionable insights for **marketing, risk management, and strategic decision-making**.
+This project focuses on building an end-to-end Bank Customer Analytics system using Power BI to analyze customer demographics, behavior, profitability, and risk.
+The goal is to help banks make data-driven decisions related to customer retention, risk management, and targeted marketing.
 
----
+🎯 Objectives
 
-## 📊 Project Overview
+Understand customer demographics and behavior
 
-- **Total Customers:** 836K  
-- **Total Transactions:** 981K  
-- **Total Revenue:** ₹1.41 Billion  
-- **Average Transaction Amount:** ₹1.44K  
-- **Maximum Transaction Amount:** ₹1.56M  
-- **Average Customer Age:** 40.47 years  
+Segment customers using RFM (Recency, Frequency, Monetary) analysis
 
-The dashboard helps stakeholders understand **who their customers are, how they transact, which segments are most valuable, and where the risks lie.**
+Identify high-value, at-risk, and lost customers
 
----
+Analyze profitability vs risk using simulated credit scores
 
-## 🔍 Key Insights
+Provide interactive dashboards for business insights
 
-### 👥 Customer Demographics
-- Gender distribution:
-  - **Male:** 75.48%
-  - **Female:** 24.52%
-- Strong presence in major cities:
-  - **Top locations:** Mumbai, New Delhi, Bangalore, Gurgaon
-- Age distribution:
-  - Average age of customers is **40.47 years**
-  - Visual breakdown across age groups with gender splits
+🧩 Dataset Overview
 
-### 💳 Transactions & Revenue
-- **Total transactions:** 981K  
-- **Total revenue:** ₹1.41 Billion  
-- **Average transaction:** ₹1.44K  
-- **Maximum transaction:** ₹1.56M  
-- Trend analysis of:
-  - Daily transaction activity
-  - Peak transaction times
-  - Customer spending behavior over time
+The dataset includes:
 
-### 🧩 RFM-Based Customer Segmentation
-Used **RFM (Recency, Frequency, Monetary)** model to segment customers into:
-- **Champions**
-- **Loyal Customers**
-- **At Risk**
-- **Lost**
-- **New Customers**
-- **Others**
+Customer details (DOB, gender, location)
 
-Key findings:
-- **Champions** generated the highest revenue: **₹561.76M**
-- Segment-wise comparison of:
-  - Average revenue per customer  
-  - Transaction frequency  
-  - Age group distribution within each segment  
+Transaction details (amount, date, time)
 
-### ⚠️ Risk & Credit Behavior
-- Customers classified into **High, Medium, and Low Risk** based on:
-  - **Credit score**
-  - **Account balance**
-  - **Transaction history**
-- Visualizations show:
-  - Credit score distribution across segments  
-  - Relationship between **risk level and account balance**  
-  - Identification of **top high-revenue but high-risk customers** for closer monitoring
+Account balance and monetary values
 
----
+🧹 Data Cleaning & Preparation
 
-## 🛠️ Features
+Removed invalid and extreme CustomerDOB values as they had negligible impact on analysis
 
-- **Interactive Power BI dashboard** with slicers for:
-  - Age group, gender, location, customer segment, risk level, date range, and transaction range
-- **Drilldown & drillthrough analysis**:
-  - From overall KPIs → segment-level → individual customer details
-- **RFM-based segmentation**:
-  - Automatically classifies customers into meaningful behavioral groups
-- **Risk analysis module**:
-  - Combines credit score, balance, and transaction metrics for risk profiling
-- Visualizations for:
-  - Age group distribution
-  - Gender distribution
-  - Geographic distribution
-  - Transaction trends & revenue patterns
-  - Segment-wise and risk-wise comparisons
+Converted TransactionDate and TransactionTime from text to proper date/time data types
 
----
+Split data into a Fact table (Transactions) and a Dimension table (Customers) to reduce redundancy and improve query performance
 
-## 🧱 Tech Stack
+📊 Dashboard Pages & Key Insights
+1️⃣ Customer Demographic Analysis
 
-- **Power BI Desktop**
-- **DAX** (Data Analysis Expressions) for:
-  - RFM scoring
-  - KPI calculations (revenue, frequency, averages, etc.)
-  - Risk scoring logic
-- **Data Sources**:
-  - Customer master data (demographics, credit score, balances)
-  - Transaction data (amounts, dates, times)
-  - Segmentation & risk mapping tables (if applicable)
+Majority of customers are male (≈72%)
 
----
+30–45 age group dominates the customer base
+
+Metro cities like Bangalore, Mumbai, and New Delhi have the highest customer concentration
+
+2️⃣ Customer Behaviour Insights
+
+Weekdays and evening hours show peak transaction activity
+
+Customers aged 30–45 contribute the highest transaction value
+
+Clear trends in transaction volume over time
+
+3️⃣ Customer Segmentation Analysis (RFM)
+
+Customers segmented into Champions, Loyal, New, At Risk, and Lost
+
+At-Risk customers generate the highest revenue
+
+Champions show the highest frequency and average monetary value
+
+4️⃣ Profitability & Risk Indicators
+
+Added simulated Credit Score and Risk Levels
+
+Majority of customers fall under High Risk
+
+Medium Risk customers maintain higher account balances than High Risk customers
+
+Identified high-revenue but high-risk customers for proactive monitoring
+
+🛠 Tools & Technologies
+
+Power BI – Data modeling, DAX, dashboards
+
+Power Query – Data cleaning and transformation
+
+DAX – RFM scoring, KPIs, measures
+
+🚀 Key Outcomes
+
+Identified high-value customers for retention strategies
+
+Enabled early risk detection using credit score simulation
+
+Delivered an interactive, business-ready analytics dashboard
+
+Provided insights to support customer loyalty and smarter risk management
+
+🔮 Future Enhancements
+
+Validate RFM thresholds with domain experts
+
+Integrate segmentation and risk data into CRM systems
+
+Launch targeted marketing campaigns based on insights
+
+Add predictive modeling for churn and default risk
+
+📷 Dashboard Preview
+![Customer Demographics](images/demographics.png)
+![Customer Segmentation](images/segmentation.png)
+![Risk & Profitability](images/risk.png)
+![Customer Behaviour](images/behaviour.png)
+Screenshots of all dashboards are included in the repository.
